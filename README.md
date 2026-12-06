@@ -11,7 +11,6 @@
 
 - `csma-v3.cc`, `experiments.py` — исходная модель и контроллер.
 - `finalize.py` — обработка без ns-3; `build_documents.py` — сборка документов.
-- `materials/` — два исходных PDF задания и лекции.
 - `results/raw.jsonl` — все измерения; `summary.csv` — средние, дисперсии, SE,
   обычные и усиленные ДИ всех точек; `by-phase.csv` — статистика по фазам.
 - `results/selected-points.csv`, `final-summary.csv`, `summary.json` — итоговые точки.
