@@ -1,0 +1,5 @@
+numpy>=1.24,<2
+scipy>=1.11,<2
+matplotlib>=3.6,<4
+reportlab>=4,<6
+python-pptx>=1,<2

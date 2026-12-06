@@ -1,0 +1,9 @@
+﻿dist,alpha,prefix_runs,support,max_zero_loss_n
+exp,10,32,801;802;804,804
+exp,10,64,801;802;804,804
+exp,10,128,801;802;804,804
+exp,10,256,801;802;804,801
+uniform,10,32,809,809
+uniform,10,64,809,809
+uniform,10,128,809,809
+uniform,10,256,809,

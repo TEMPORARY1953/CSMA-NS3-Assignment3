@@ -1,0 +1,57 @@
+{
+  "raw": {
+    "records": 30632,
+    "config_lines": 1,
+    "bytes": 13172636,
+    "original_sha256": "23d9b91b14c8bbd2a0c391683bfe99ae09c15df94d119e51cd59c4b5477bb569",
+    "copy_sha256": "23d9b91b14c8bbd2a0c391683bfe99ae09c15df94d119e51cd59c4b5477bb569",
+    "byte_identical_to_original": true,
+    "phases": {
+      "pilot": 904,
+      "measure": 29728
+    },
+    "unique_run_identities": true,
+    "complete_run_sequences": true,
+    "all_records_valid": true,
+    "all_records_used_in_statistics": true
+  },
+  "sources": {
+    "files_outside_submission_checked": 105,
+    "content_size_mtime_unchanged": true,
+    "no_files_added_outside_submission": true,
+    "no_files_deleted_outside_submission": true,
+    "model_copy_identical": true,
+    "model_sha256": "ca0a45c68f70c636e333a521b640ff34ec62ee73d6a5b03e0fa75de570a96131",
+    "experiments_copy_identical": true,
+    "experiments_sha256": "f9d2928c2f39096e6dfd818790aed8517bb138dc8718e5f8ecf4b5495ff5a042"
+  },
+  "model_checks": {
+    "packet_balances_checked": 30632,
+    "metric_formulas_checked": 30632,
+    "queue_and_utilization_bounds_checked": 30632,
+    "new_simulations_started": 0,
+    "model_changed": false
+  },
+  "documents": {
+    "report_pages": 12,
+    "presentation_slides": 10,
+    "pptx_renderer": "LibreOffice Impress 24.2.7, PDF export",
+    "native_pptx_text_fully_rendered": true,
+    "report_and_slide_text_within_page_bounds": true,
+    "speech_words": 882,
+    "estimated_speech_minutes_at_140_wpm": 6.3,
+    "means_variances_ordinary_and_adjusted_intervals_cross_checked": 1080,
+    "all_report_pages_and_slides_visually_reviewed": true,
+    "text_wrap_and_overlap_issues_corrected": true
+  },
+  "precision": {
+    "all_required_characteristics_meet_5_percent": false,
+    "retries_queue_utilization_at_12_main_points_meet_5_percent": true,
+    "exp_alpha10_n804_loss_relative_halfwidth_percent": 149.1759981524016,
+    "uniform_alpha10_n809_loss_relative_halfwidth_percent": 128.99717464050076,
+    "uniform_alpha10_confirmed_n247_queue_relative_halfwidth_percent": 6.759047365517319,
+    "zero_loss_relative_precision": null,
+    "uniform_alpha10_n248_retry_threshold_resolved": false
+  },
+  "errors": []
+}
